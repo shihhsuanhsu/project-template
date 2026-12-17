@@ -76,6 +76,7 @@ For good coding practices, refer to [PEP 8](https://peps.python.org/pep-0008/).
 This project template, by default,
     runs [`black` (code formatter)](https://black.readthedocs.io/en/stable/index.html)
     on all python scripts when building the project.
+Use the force-exclude regular expression in pyproject.toml to specify additional files and directories that Black should ignore.
 
 ### Speed up estimators
 

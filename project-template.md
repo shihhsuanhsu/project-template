@@ -1,11 +1,15 @@
 # Project Template
 
-Version: 0.2.19
+Version: 0.2.20
 
 **NOTE:** Please do not modify this file.
 Shih-Hsuan uses this file to track the project template version.
 
 ## Update log
+
+### 0.2.20
+
+- Create a `pyproject.toml` for specifying files to be ignored by `black` easier
 
 ### 0.2.19
 

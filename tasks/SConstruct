@@ -18,9 +18,6 @@ sys.path.append("common/code")
 # allows importing IMAGE_FORMATS.IMAGE_FORMATS in SConscript files
 from plot_settings import IMAGE_FORMATS
 
-LINE_LENGTH = 80
-"""Line length used by black formatter."""
-
 # run the monkey patch to override the SCons warning function
 override_warn()
 
@@ -36,8 +33,7 @@ if not GetOption("clean"):
     # run black formatter all python files
     print("Running black formatter on all Python and SCons files...")
     subprocess.run(
-        ["black", f"--line-length={LINE_LENGTH}", ".", "SConstruct"]
-        + [str(file) for file in sconscript_files]
+        ["black", ".", "SConstruct"] + [str(file) for file in sconscript_files]
     )
 
 # initiate an environment.

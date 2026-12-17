@@ -1,0 +1,13 @@
+[tool.black]
+line-length = 80
+
+force-exclude = '''
+(
+    /secrets/
+    | /[^/]*private[^/]*/
+    | /input/
+    | /output/
+    | /logs/
+    | .*_noformat\.py$
+)
+'''
